@@ -1,9 +1,9 @@
 ### Introduction
 - [Overview](Home)
 - [Introduction](Introduction)
-- [Project Goals and Objectives](Objectives)
-- [Problem Statement] (Problem Statement)
-- [Scope and Limitation] (Scope and Limitation)
+- [Project Objectives](Project Objectives)
+- [Problem Statement](Problem Statement)
+- [Scope and Limitation](Scope and Limitation)
 
 ### Planning
 - [Brainstorming](Brainstorming)
