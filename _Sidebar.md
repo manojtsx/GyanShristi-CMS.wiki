@@ -2,7 +2,8 @@
 - [Overview](Home)
 - [Introduction](Introduction)
 - [Project Goals and Objectives](Objectives)
-- [Target Audience](Target-Audience)
+- [Problem Statement](Problem Statement)
+- [Scope and Limitation](Scope and Limitation)
 
 ### Planning
 - [Brainstorming](Brainstorming)
