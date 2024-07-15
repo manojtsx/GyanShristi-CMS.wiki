@@ -1,5 +1,3 @@
-### GyanShristi Project Roadmap: Coding and Development
-
 **Set up development environment:**
 - Configure development tools and environment for the project.
 
